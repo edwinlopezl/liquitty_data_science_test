@@ -1,0 +1,23 @@
+# Data
+*.xlsx
+*.csv
+
+# Outputs del modelo
+*.pkl
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
